@@ -2,23 +2,7 @@
   "associatedLayout": "Nivel1",
   "name": "Layout_Estados_Reinicio",
   "instances": [
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 0,
-      "height": 721,
-      "keepRatio": true,
-      "layer": "",
-      "name": "ui_velo_jugar",
-      "persistentUuid": "aa35bea5-42b9-458a-99f6-3cae384b4375",
-      "width": 1282,
-      "x": 0,
-      "y": 0,
-      "zOrder": 130,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
+    
     {
       "angle": 0,
       "customSize": true,
