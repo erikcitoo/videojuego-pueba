@@ -2,7 +2,6 @@
   "associatedLayout": "Nivel1",
   "name": "Layout_Estados_Reinicio",
   "instances": [
-    
     {
       "angle": 0,
       "customSize": true,
@@ -102,7 +101,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": false,
-    "zoomFactor": 0.5653158055126322,
+    "zoomFactor": 0.5843784410740942,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor",
