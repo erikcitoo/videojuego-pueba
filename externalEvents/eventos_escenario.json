@@ -2,7 +2,6 @@
   "associatedLayout": "Nivel1",
   "name": "Eventos_Escenario",
   "events": [
-    
     {
       "type": "BuiltinCommonInstructions::Comment",
       "color": {
@@ -15,15 +14,6 @@
       },
       "comment": "Pausas aleatorias de la mascletà usando los temporizadores mascleta \n"
     },
-
-
-
-
-
-
-
-
-    
     {
       "type": "BuiltinCommonInstructions::Standard",
       "conditions": [
@@ -113,10 +103,14 @@
       "actions": [
         {
           "type": {
-            "value": "Hide"
+            "value": "Create"
           },
           "parameters": [
-            "fx_explosion_mascleta"
+            "",
+            "fx_chispas",
+            "0",
+            "0",
+            ""
           ]
         }
       ]
