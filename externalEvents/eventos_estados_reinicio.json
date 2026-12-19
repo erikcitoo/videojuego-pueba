@@ -139,6 +139,15 @@
             "ui_grupo_derrota",
             ""
           ]
+        },
+        {
+          "type": {
+            "value": "Show"
+          },
+          "parameters": [
+            "ui_texto_controles_provisional",
+            ""
+          ]
         }
       ],
       "events": [
