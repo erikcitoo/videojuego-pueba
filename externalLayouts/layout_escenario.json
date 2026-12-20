@@ -2,23 +2,7 @@
   "associatedLayout": "Nivel1",
   "name": "Layout_Escenario",
   "instances": [
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 721,
-      "keepRatio": true,
-      "layer": "fondo",
-      "name": "env_cielo_fondo",
-      "persistentUuid": "dc66ae2e-1f03-4a52-bcbe-0ce216a364bd",
-      "width": 1279,
-      "x": 0,
-      "y": -1,
-      "zOrder": 1,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
+    
     {
       "angle": 0,
       "customSize": true,
@@ -28,7 +12,7 @@
       "layer": "fondo",
       "name": "env_edificios_fondo",
       "persistentUuid": "1be2a198-12aa-4e83-b1eb-d9a060097865",
-      "width": 1277,
+      "width": 1577,
       "x": -9,
       "y": 28,
       "zOrder": 2,
