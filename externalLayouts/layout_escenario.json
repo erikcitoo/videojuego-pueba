@@ -271,22 +271,7 @@
       "stringProperties": [],
       "initialVariables": []
     },
-    {
-      "angle": 280,
-      "customSize": false,
-      "height": 0,
-      "keepRatio": true,
-      "layer": "fondo",
-      "name": "env_humo_mascleta",
-      "persistentUuid": "8c8eb103-f5f4-4c07-a9f6-fd4c5504aeb0",
-      "width": 0,
-      "x": 589,
-      "y": 401,
-      "zOrder": 18,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    }
+    
   ],
   "editionSettings": {
     "grid": false,
