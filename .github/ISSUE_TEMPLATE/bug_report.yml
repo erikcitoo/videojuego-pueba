@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Completa los datos para que GitHub etiquete el fallo y lo asigne automáticamente al responsable.
+        Completa los datos para clasificar el fallo al crearlo. Si hay responsables configurados, se solicitará su asignación.
 
   - type: dropdown
     id: rama
@@ -18,8 +18,9 @@ body:
         - qa/integracion-erik
         - feat/protagonista-alexis
         - feat/jefe-pablo
-        - feat/ui-jaume
+        - ui/interfaz-jaume
         - art/escenarios-laura
+        - art/personajes-marta
         - audio/sonido-adrian
     validations:
       required: true
@@ -37,16 +38,12 @@ body:
     validations:
       required: true
 
-  - type: dropdown
+  - type: input
     id: nivel
     attributes:
       label: Nivel o Escena afectada
-      description: Escena o pantalla donde ocurre el problema
-      options:
-        - Nivel 1
-        - Menú Principal
-        - Pantalla Victoria / Derrota
-        - Otro / General
+      description: Escribe el número de nivel (Nivel1, Nivel2, Nivel3...) o Menú Principal, Pantalla Victoria / Derrota u Otro / General.
+      placeholder: Nivel2
     validations:
       required: true
 
