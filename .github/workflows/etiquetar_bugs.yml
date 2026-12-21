@@ -41,9 +41,12 @@ jobs:
           level = re.fullmatch(r"Nivel[ _-]*([1-9][0-9]{0,5})", scene, flags=re.I|re.ASCII)
           if level:
               scene = "Nivel " + level[1]
-          elif scene not in ("Menú Principal", "Pantalla Victoria / Derrota", "Otro / General"):
-              print("Escena desconocida. Usa Nivel seguido de un número positivo u Otro / General.")
-              sys.exit(0)
+          else:
+              known = ("Menú Principal", "Pantalla Victoria / Derrota", "Otro / General")
+              scene = {label.casefold(): label for label in known}.get(scene.casefold())
+              if scene is None:
+                  print("::warning::Escena desconocida o nivel no válido. Usa Nivel1 o superior, o elige Otro / General. No se asignaron etiquetas.")
+                  sys.exit(0)
           if branch not in roles or severity not in ("Crítico", "Alto", "Medio", "Bajo"):
               sys.exit(0)
           label, selected = roles[branch]
