@@ -77,6 +77,17 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema operativo
+      options:
+        - Windows 10 u 11
+        - Ubuntu
+        - Otro
+    validations:
+      required: true
+
   - type: textarea
     id: descripcion
     attributes:
@@ -125,5 +136,5 @@ body:
       options:
         - label: He revisado que este fallo no esté ya abierto en la pestaña Issues.
           required: true
-        - label: He actualizado mi copia local antes de probar (1 - Abrir Videojuego).
+        - label: He actualizado mi copia local con Fallera Studio antes de probar.
           required: true
