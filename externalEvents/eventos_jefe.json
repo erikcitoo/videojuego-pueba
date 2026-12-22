@@ -43,16 +43,6 @@
                 "-",
                 "1"
               ]
-            },
-            {
-              "type": {
-                "value": "TextObject::Text::SetFontSize"
-              },
-              "parameters": [
-                "Boss_TextoVida",
-                "=",
-                "10"
-              ]
             }
           ]
         },
